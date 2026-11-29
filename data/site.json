@@ -1108,6 +1108,18 @@
    "image": "https://cdn.sanity.io/images/e14cuovy/production/8d2cb53fc03957cc247ab481f7c035e196ed939e-2400x1260.png"
   },
   {
+   "id": "mingcute",
+   "name": "MingCute",
+   "url": "https://www.mingcute.com/",
+   "category": "design",
+   "discount": "30% off all MingCute products",
+   "code": "BF2026",
+   "starts": "2026-11-29",
+   "ends": "",
+   "description": "An open source icon library with a Pro set, a Figma UI kit and packages for React, Vue, Svelte and plain SVG",
+   "added": "2026-11-29"
+  },
+  {
    "id": "mole",
    "name": "Mole",
    "url": "https://mole.fit/",
