@@ -6,6 +6,9 @@ code:
 starts: 2026-11-24
 ends: 2026-12-01
 description: AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging in the browser, with an MCP server
-image:
+image: https://ai-architectures.com/twitter-image?6681bdfacff64cb9
 logo: https://ai-architectures.com/apple-touch-icon.png
-relation: I built it
+relation: I built it or work on it
+added: 2026-11-29
+submitter: 20vision
+source: #102
