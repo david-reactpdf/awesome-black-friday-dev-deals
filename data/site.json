@@ -129,20 +129,6 @@
    "logo": "https://agnt.gg/assets/social/agnt-logo-512.png"
   },
   {
-   "id": "ai-architectures",
-   "name": "AI Architectures",
-   "url": "https://ai-architectures.com/pricing",
-   "category": "design",
-   "discount": "35% off Starter yearly ($149 instead of $228)",
-   "code": "",
-   "starts": "2026-11-24",
-   "ends": "2026-12-01",
-   "description": "AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging in the browser, with an MCP server",
-   "added": "2026-11-29",
-   "image": "https://ai-architectures.com/twitter-image?6681bdfacff64cb9",
-   "logo": "https://ai-architectures.com/apple-touch-icon.png"
-  },
-  {
    "id": "akev",
    "name": "Akev",
    "url": "https://akev.dev/pricing",
