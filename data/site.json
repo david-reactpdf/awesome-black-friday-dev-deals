@@ -375,6 +375,20 @@
    "logo": "https://codesnippets.pro/wp-content/uploads/2024/03/cropped-code-snippets-pro-icon-social-round-512px-180x180.webp"
   },
   {
+   "id": "codecademy",
+   "name": "Codecademy",
+   "url": "https://www.codecademy.com/pricing",
+   "category": "learn",
+   "discount": "60% off a year of Pro or Pro Student",
+   "code": "BF2026",
+   "starts": "2026-11-29",
+   "ends": "2026-12-02",
+   "description": "Interactive coding courses and career paths in the browser, covering Python, JavaScript, SQL, data science and more",
+   "added": "2026-11-29",
+   "image": "https://images.codecademy.com/social/logo-codecademy-social.png",
+   "logo": "https://www.codecademy.com/apple-touch-icon.png"
+  },
+  {
    "id": "codify",
    "name": "Codify",
    "url": "https://codifycli.com/pricing",
@@ -661,6 +675,20 @@
    "added": "2026-11-27",
    "image": "https://flaviocopes.com/img/og.png",
    "logo": "https://flaviocopes.com/img/apple-touch-icon.png"
+  },
+  {
+   "id": "fliki",
+   "name": "Fliki",
+   "url": "https://fliki.ai/pricing",
+   "category": "media",
+   "discount": "50% off annual Standard and Premium plans",
+   "code": "FLIKIBFCM50",
+   "starts": "2026-11-29",
+   "ends": "",
+   "description": "An online tool that turns scripts, articles and slides into videos with AI voiceovers in many languages",
+   "added": "2026-11-29",
+   "image": "https://cdn.fliki.ai/public/image/ogp/default.png",
+   "logo": "https://cdn.fliki.ai/public/favicon/apple-touch-icon.png?v=0.1"
   },
   {
    "id": "flux-ui",
