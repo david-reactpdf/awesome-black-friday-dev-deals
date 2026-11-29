@@ -6,6 +6,9 @@ code:
 starts: 2026-11-29
 ends:
 description: An email and SMS marketing service with a drag and drop editor, automations, signup forms and a free plan for small lists
-image:
-logo:
-relation: No relation
+image: https://www.sender.net/assets/compressed-images/sender-cover.png
+logo: https://www.sender.net/assets/touchicon-180.png?v=1
+relation: I found it and have no relation to it
+added: 2026-11-29
+submitter: meSingh
+source: #104
