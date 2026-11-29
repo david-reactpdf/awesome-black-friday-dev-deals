@@ -5,7 +5,10 @@ discount: 50% off Developer and Organization licenses and renewals
 code: BFCM2026
 starts: 2026-11-27
 ends: 2026-12-01
-description: PDF viewer component for React apps with search, highlights and programmatic control. Perpetual license.
-image:
-logo:
-relation: I built it
+description: PDF viewer component for React apps with search, highlights and programmatic control. Perpetual license
+image: https://www.react-pdf-kit.dev/react-pdf-kit-pricing-og.png
+logo: https://www.react-pdf-kit.dev/apple-icon.png?apple-icon.52cee2ec.png
+relation: I built it or work on it
+added: 2026-11-29
+submitter: david-reactpdf
+source: #103

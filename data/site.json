@@ -1482,6 +1482,20 @@
    "logo": "https://public-files.gumroad.com/0aedv07xv4eat5ncuu4k5kdzyarx"
   },
   {
+   "id": "react-pdf-kit",
+   "name": "React PDF Kit",
+   "url": "https://www.react-pdf-kit.dev/pricing",
+   "category": "dev",
+   "discount": "50% off Developer and Organization licenses and renewals",
+   "code": "BFCM2026",
+   "starts": "2026-11-27",
+   "ends": "2026-12-01",
+   "description": "PDF viewer component for React apps with search, highlights and programmatic control. Perpetual license",
+   "added": "2026-11-29",
+   "image": "https://www.react-pdf-kit.dev/react-pdf-kit-pricing-og.png",
+   "logo": "https://www.react-pdf-kit.dev/apple-icon.png?apple-icon.52cee2ec.png"
+  },
+  {
    "id": "refer-is",
    "name": "refer.is",
    "url": "https://refer.is/pricing",
